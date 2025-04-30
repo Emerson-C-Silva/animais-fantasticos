@@ -57,8 +57,6 @@ console.log(lastP[lastP.length - 1]); */
 const paragrafo = document.querySelectorAll("p");
 console.log(paragrafo);
 
-paragrafo.forEach((item) => console.log(item));
-
 // Mostre o texto dos parágrafos no console
 paragrafo.forEach((item) => console.log(item.innerText));
 
