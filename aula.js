@@ -69,7 +69,7 @@ let i = 0;
 imgs.forEach(() => console.log(i++));
 
 imgs.forEach(() => i++);
-*/
+
 
 // Adicione a classe ativo a todos os itens do menu
 const ativo = document.querySelectorAll(".menu a");
@@ -95,3 +95,40 @@ img.forEach((item) => {
 // Modifique o href do link externo no menu
 const linkExterno = document.querySelector('a[href^="https"]');
 linkExterno.setAttribute("href", "mudado");
+*/
+
+// Verifique a distância da primeira imagem
+// em relação ao topo da página
+const distanciaTop = document.querySelector("img");
+console.log(distanciaTop.offsetTop);
+
+// Retorne a soma da largura de todas as imagens
+const somaImg = document.querySelectorAll("img");
+let soma = 0;
+const somas = somaImg.forEach((img) => {
+  soma += img.offsetWidth;
+  console.log(img.offsetWidth);
+});
+console.log(soma);
+
+// Verifique se os links da página possuem
+// o mínimo recomendado para telas utilizadas
+// com o dedo. (48px/48px de acordo com o google)
+const link = document.querySelectorAll("a");
+link.forEach((item) => {
+  const altura = item.offsetHeight;
+  const largura = item.offsetWidth;
+  if (altura >= 48 && largura >= 48) {
+    console.log(item, "esta dentro do minimo solicitado");
+  } else {
+    console.log(item, "menor que o minimo");
+  }
+});
+
+// Se o browser for menor que 720px,
+// adicione a classe menu-mobile ao menu
+const small = window.matchMedia("(max-width: 720px)");
+if (small.matches) {
+  const menu = document.querySelector(".menu");
+  menu.classList.add("menu-mobile");
+}
