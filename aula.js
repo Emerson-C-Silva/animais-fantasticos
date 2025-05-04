@@ -95,7 +95,7 @@ img.forEach((item) => {
 // Modifique o href do link externo no menu
 const linkExterno = document.querySelector('a[href^="https"]');
 linkExterno.setAttribute("href", "mudado");
-*/
+
 
 // Verifique a distância da primeira imagem
 // em relação ao topo da página
@@ -132,3 +132,53 @@ if (small.matches) {
   const menu = document.querySelector(".menu");
   menu.classList.add("menu-mobile");
 }
+  
+
+// Quando o usuário clicar nos links internos do site,
+// adicione a classe ativo ao item clicado e remova dos
+// demais itens caso eles possuam a mesma. Previna
+// o comportamento padrão desses links
+const links = document.querySelectorAll('a[href^="#"]');
+
+function clickClass(event) {
+  event.preventDefault();
+  console.log(event.target);
+  links.forEach((link) => {
+    link.classList.remove("ativo");
+  });
+  event.target.classList.add("ativo");
+}
+
+links.forEach((link) => {
+  link.addEventListener("click", clickClass);
+});
+
+// Selecione todos os elementos do site começando a partir do body,
+// ao clique mostre exatamente quais elementos estão sendo clicados
+const elemento = document.querySelectorAll("body *");
+
+function aqui(e) {
+  console.log(e.currentTarget);
+}
+
+elemento.forEach((clicou) => {
+  clicou.addEventListener("click", aqui);
+});
+
+// Utilizando o código anterior, ao invés de mostrar no console,
+// remova o elemento que está sendo clicado, o método remove() remove um elemento
+//function remover(event) {
+//event.currentTarget.remove();
+//}
+
+//elemento.forEach((clicou) => {
+//clicou.addEventListener("click", remover);
+//});
+
+// Se o usuário clicar na tecla (t), aumente todo o texto do site.
+function aumentar(event) {
+  if (event.key === "t") document.documentElement.classList.toggle("grande");
+}
+
+window.addEventListener("keydown", aumentar);
+*/
