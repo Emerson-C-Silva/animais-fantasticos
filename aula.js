@@ -182,3 +182,23 @@ function aumentar(event) {
 
 window.addEventListener("keydown", aumentar);
 */
+
+// Duplique o menu e adicione ele em copy
+const menu = document.querySelector("nav");
+const cloneMenu = menu.cloneNode(true);
+const footer = document.querySelector(".copy");
+const copy = footer.querySelector("p");
+footer.replaceChild(cloneMenu, copy);
+
+// Selecione o primeiro DT da dl de Faq
+const faq = document.querySelector(".faq");
+const dl = faq.querySelector("dt");
+console.log(dl);
+
+// Selecione o DD referente ao primeiro DT
+const proxdd = dl.nextElementSibling;
+console.log(proxdd);
+
+// Substitua o conteúdo html de .faq pelo de .animais
+const animais = document.querySelector("#animais");
+faq.innerHTML = animais.innerHTML;
