@@ -181,7 +181,7 @@ function aumentar(event) {
 }
 
 window.addEventListener("keydown", aumentar);
-*/
+
 
 // Duplique o menu e adicione ele em copy
 const menu = document.querySelector("nav");
@@ -202,3 +202,4 @@ console.log(proxdd);
 // Substitua o conteúdo html de .faq pelo de .animais
 const animais = document.querySelector("#animais");
 faq.innerHTML = animais.innerHTML;
+*/
