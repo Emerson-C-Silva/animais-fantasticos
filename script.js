@@ -41,3 +41,31 @@ function initAccordion() {
   }
 }
 initAccordion();
+
+//Scroll Suave Link Interno
+const scrollMenuInterno = document.querySelectorAll('.js-menu a[href^="#"]');
+
+function initScroll() {
+  function scrollSection(event) {
+    event.preventDefault();
+    const href = event.currentTarget.getAttribute("href");
+    const section = document.querySelector(href);
+
+    //WINDOW.SCORLLTO()
+    //window.scrollTo({
+    //top: section.offsetTop,
+    //behavior: "smooth",
+    //});
+
+    //ELEMENT.SCROLLINTOVIEW()
+    section.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }
+
+  scrollMenuInterno.forEach((link) => {
+    link.addEventListener("click", scrollSection);
+  });
+}
+initScroll();
