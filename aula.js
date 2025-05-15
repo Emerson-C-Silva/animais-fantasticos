@@ -306,3 +306,81 @@ document;
 // presentes no Chrome que não existem no Firefox
 
 */
+// Utilizando o foreach na array abaixo,
+// some os valores de Taxa e os valores de Recebimento
+
+const transacoes = [
+  {
+    descricao: "Taxa do Pão",
+    valor: "R$ 39",
+  },
+  {
+    descricao: "Taxa do Mercado",
+    valor: "R$ 129",
+  },
+  {
+    descricao: "Recebimento de Cliente",
+    valor: "R$ 99",
+  },
+  {
+    descricao: "Taxa do Banco",
+    valor: "R$ 129",
+  },
+  {
+    descricao: "Recebimento de Cliente",
+    valor: "R$ 49",
+  },
+];
+
+let somaTaxa = 0;
+let somaRecebimento = 0;
+transacoes.forEach((item) => {
+  const numeroLimpo = item.valor.replace("R$ ", "");
+  //const num = Number(numeroLimpo);
+  if (item.descricao.startsWith("Taxa")) {
+    somaTaxa += +numeroLimpo;
+  } else if (item.descricao.startsWith("Receb")) {
+    somaRecebimento += +numeroLimpo;
+  } //else {console.log("no");
+});
+console.log("Total da soma das taxas é igual a ", somaTaxa);
+console.log("Total da soma dos recebimentos é igual a ", somaRecebimento);
+
+// Retorne uma array com a lista abaixo
+const transportes = "Carro;Avião;Trem;Ônibus;Bicicleta";
+
+const arrayItem = transportes.split(";");
+console.log(arrayItem);
+
+// Substitua todos os span's por a's
+const html = `<ul>
+                <li><span>Sobre</span></li>
+                <li><span>Produtos</span></li>
+                <li><span>Contato</span></li>
+              </ul>`;
+
+const removeSpan = html.split("span");
+const subA = removeSpan.join("a");
+
+console.log(subA);
+
+// Retorne o último caracter da frase
+const frase = "Melhor do ano!";
+
+console.log(frase.charAt(frase.length - 1));
+
+// Retorne o total de taxas
+const transacoes1 = [
+  "Taxa do Banco",
+  "   TAXA DO PÃO",
+  "  taxa do mercado",
+  "depósito Bancário",
+  "TARIFA especial",
+];
+let cont = 0;
+transacoes1.forEach(() => {
+  if (transacoes1[cont].toLowerCase().trim().startsWith("taxa")) {
+    cont += 1;
+  }
+});
+console.log(cont);
