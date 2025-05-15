@@ -242,7 +242,6 @@ function Dom(seletor) {
 }
 
 const listaLI = new Dom("li");
-*/
 
 // Crie uma função construtora de Pessoas
 // Deve conter nome, sobrenome e idade
@@ -288,3 +287,22 @@ li.click();
 // Qual o construtor do dado abaixo:
 li.hidden.constructor.name;
 //'String'
+
+
+// Liste 5 objetos nativos
+Object;
+String;
+Array;
+Function;
+
+// Liste 5 objetos do browser
+NodeList;
+HTMLCollection;
+Element;
+window;
+document;
+
+// Liste 2 Métodos, Propriedades ou Objetos
+// presentes no Chrome que não existem no Firefox
+
+*/
