@@ -305,7 +305,7 @@ document;
 // Liste 2 Métodos, Propriedades ou Objetos
 // presentes no Chrome que não existem no Firefox
 
-*/
+
 // Utilizando o foreach na array abaixo,
 // some os valores de Taxa e os valores de Recebimento
 
@@ -384,3 +384,31 @@ transacoes1.forEach(() => {
   }
 });
 console.log(cont);
+*/
+
+// Retorne um número aleatório
+// entre 1050 e 2000
+
+console.log(Math.random() * (2000 - 1050 + 1) + 1050);
+
+// Retorne o maior número da lista abaixo
+const numeros = "4, 5, 20, 8, 9";
+const num = numeros.split(", ");
+console.log(Math.max(...num));
+
+// Crie uma função para limpar os preços
+// e retornar os números com centavos arredondados
+// depois retorne a soma total
+const listaPrecos = ["R$ 59,99", " R$ 100,222", "R$ 230  ", "r$  200"];
+//console.log(listaPrecos);
+let somaTotal = 0;
+function limpMoney() {
+  listaPrecos.forEach((item) => {
+    limp = item.trim().toUpperCase().replace("R$ ", "").replace(",", ".");
+    console.log(Math.round(parseFloat(limp)));
+    somaTotal += parseFloat(limp);
+  });
+  console.log("A soma total é de R$", somaTotal.toFixed(2));
+}
+
+limpMoney();
