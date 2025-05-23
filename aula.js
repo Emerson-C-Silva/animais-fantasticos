@@ -411,7 +411,7 @@ function limpMoney() {
 }
 
 limpMoney();
-*/
+
 
 const comidas = ["Pizza", "Frango", "Carne", "Macarrão"];
 // Remova o primeiro valor de comidas e coloque em uma variável
@@ -460,3 +460,71 @@ console.log(carros);
 carros.pop();
 console.log(cloneCarros);
 console.log(carros);
+*/
+
+// Selecione cada curso e retorne uma array
+// com objetos contendo o título, descricao,
+// aulas e horas de cada curso
+
+const cursos = document.querySelectorAll(".curso");
+const arrayCursos = Array.from(cursos);
+
+const objetoCurso = arrayCursos.map((curso) => {
+  return {
+    titulo: curso.querySelector("h1").innerText,
+    descricao: curso.querySelector("p").innerText,
+    aulas: curso.querySelector(".aulas").innerText,
+    horas: curso.querySelector(".horas").innerText,
+  };
+});
+console.log(objetoCurso);
+
+// Retorne uma lista com os
+// números maiores que 100
+const numeros = [3, 44, 333, 23, 122, 322, 33];
+
+const maior = numeros.filter((n) => n > 100);
+console.log(maior);
+
+// Verifique se Baixo faz parte
+// da lista de instrumentos e retorne true
+const instrumentos = ["Guitarra", "Baixo", "Bateria", "Teclado"];
+const verify = instrumentos.some((instrumento) => {
+  return instrumento === "Baixo";
+});
+console.log(verify);
+
+// Retorne o valor total das compras
+const compras = [
+  {
+    item: "Banana",
+    preco: "R$ 4,99",
+  },
+  {
+    item: "Ovo",
+    preco: "R$ 2,99",
+  },
+  {
+    item: "Carne",
+    preco: "R$ 25,49",
+  },
+  {
+    item: "Refrigerante",
+    preco: "R$ 5,35",
+  },
+  {
+    item: "Quejo",
+    preco: "R$ 10,60",
+  },
+];
+
+console.log(compras);
+
+const valoresComp = compras
+  .map((item) => {
+    return +item.preco.replace("R$ ", "").replace(",", ".");
+  })
+  .reduce((acumulador, atual) => {
+    return (acumulador += atual);
+  }, 0);
+console.log("soma dos preços é de:", valoresComp);
