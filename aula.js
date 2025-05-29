@@ -203,6 +203,9 @@ console.log(proxdd);
 const animais = document.querySelector("#animais");
 faq.innerHTML = animais.innerHTML;
 
+
+//CONSTRUCTOR FUNCTION
+
 // Transforme o objeto abaixo em uma Constructor Function
 function Pessoa(nome, idade) {
   this.nome = nome;
@@ -242,6 +245,9 @@ function Dom(seletor) {
 }
 
 const listaLI = new Dom("li");
+
+
+//PROTOTYPE
 
 // Crie uma função construtora de Pessoas
 // Deve conter nome, sobrenome e idade
@@ -289,6 +295,8 @@ li.hidden.constructor.name;
 //'String'
 
 
+//NATIVE, HOST E USER
+
 // Liste 5 objetos nativos
 Object;
 String;
@@ -305,6 +313,8 @@ document;
 // Liste 2 Métodos, Propriedades ou Objetos
 // presentes no Chrome que não existem no Firefox
 
+
+//STRING
 
 // Utilizando o foreach na array abaixo,
 // some os valores de Taxa e os valores de Recebimento
@@ -385,6 +395,8 @@ transacoes1.forEach(() => {
 });
 console.log(cont);
 
+//NUMBER E MATH
+
 // Retorne um número aleatório
 // entre 1050 e 2000
 
@@ -412,6 +424,7 @@ function limpMoney() {
 
 limpMoney();
 
+//ARRAY
 
 const comidas = ["Pizza", "Frango", "Carne", "Macarrão"];
 // Remova o primeiro valor de comidas e coloque em uma variável
@@ -460,7 +473,9 @@ console.log(carros);
 carros.pop();
 console.log(cloneCarros);
 console.log(carros);
-*/
+
+
+//ARRAY E INTERAÇÃO
 
 // Selecione cada curso e retorne uma array
 // com objetos contendo o título, descricao,
@@ -528,3 +543,38 @@ const valoresComp = compras
     return (acumulador += atual);
   }, 0);
 console.log("soma dos preços é de:", valoresComp);
+*/
+
+// Retorne a soma total de caracteres dos
+// parágrafos acima utilizando reduce
+
+const paragrafos = document.querySelectorAll(".function p");
+
+const totalCaracter = Array.prototype.reduce.call(
+  paragrafos,
+  (acumulador, p) => {
+    return (acumulador += p.innerText.length);
+  },
+  0
+);
+console.log(totalCaracter);
+
+// Crie uma função que retorne novos elementos
+// html, com os seguintes parâmetros
+// tag, classe e conteudo.
+
+function criarElemento(tag, classe, conteudo) {
+  const elemento = document.createElement(tag);
+  classe ? elemento.classList.add(classe) : "";
+  conteudo ? (elemento.innerHTML = conteudo) : "";
+  return elemento;
+}
+
+console.log(criarElemento("h1", "titulo", "algo"));
+
+// Crie uma nova função utilizando a anterior como base
+// essa nova função deverá sempre criar h1 com a
+// classe titulo. Porém o parâmetro conteudo continuará dinâmico
+
+const Titulo = criarElemento.bind(null, "h1", "titulo");
+console.log(Titulo("alguma"));
