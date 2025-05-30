@@ -543,7 +543,7 @@ const valoresComp = compras
     return (acumulador += atual);
   }, 0);
 console.log("soma dos preços é de:", valoresComp);
-*/
+
 
 // Retorne a soma total de caracteres dos
 // parágrafos acima utilizando reduce
@@ -578,3 +578,46 @@ console.log(criarElemento("h1", "titulo", "algo"));
 
 const Titulo = criarElemento.bind(null, "h1", "titulo");
 console.log(Titulo("alguma"));
+*/
+
+// Crie uma função que verifique
+// corretamente o tipo de dado
+
+function verificar(dado) {
+  return Object.prototype.toString.call(dado);
+}
+
+console.log(verificar([]));
+
+// Crie um objeto quadrado com
+// a propriedade lados e torne
+// ela imutável
+
+const quadrado = {
+  lado: 4,
+};
+
+Object.freeze(quadrado);
+
+//Object.defineProperties(quadrado, {
+//lado: {
+//value: 4,
+//},
+//});
+
+// Previna qualquer mudança
+// no objeto abaixo
+const configuracao = {
+  width: 800,
+  height: 600,
+  background: "#333",
+};
+
+Object.freeze(configuracao);
+
+// Liste o nome de todas
+// as propriedades do
+// protótipo de String e Array
+
+console.log(Object.getOwnPropertyNames(String.prototype));
+console.log(Object.getOwnPropertyNames(Array.prototype));
