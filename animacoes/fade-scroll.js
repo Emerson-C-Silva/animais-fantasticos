@@ -15,3 +15,4 @@ export default function initAnimacaoScroll() {
     window.addEventListener("scroll", animaScroll);
   }
 }
+//Animação ao Scroll

@@ -24,3 +24,4 @@ export default function initScroll() {
     link.addEventListener("click", scrollSection);
   });
 }
+//Scroll Suave Link Interno

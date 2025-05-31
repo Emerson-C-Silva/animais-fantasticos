@@ -15,3 +15,4 @@ export default function initAccordion() {
     });
   }
 }
+//Accordion List

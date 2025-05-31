@@ -20,3 +20,4 @@ export default function initTabNav() {
     });
   }
 }
+// navegação por tab
