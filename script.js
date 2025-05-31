@@ -1,7 +1,7 @@
 // navegação por tab
 function initTabNav() {
-  const tabMenu = document.querySelectorAll(".js-tabmenu li");
-  const tabContent = document.querySelectorAll(".js-tabcontent section");
+  const tabMenu = document.querySelectorAll('[data-tab="menu"] li');
+  const tabContent = document.querySelectorAll('[data-tab="content"] section');
 
   if (tabMenu.length && tabContent.length) {
     tabContent[0].classList.add("ativo");
@@ -10,7 +10,8 @@ function initTabNav() {
       tabContent.forEach((section) => {
         section.classList.remove("ativo");
       });
-      tabContent[index].classList.add("ativo");
+      tabContent[index].classList.add("ativo"),
+        tabContent[index].classList.add(tabContent[index].dataset.anime);
     }
 
     tabMenu.forEach((itemMenu, index) => {
@@ -24,7 +25,7 @@ initTabNav();
 
 //Accordion List
 function initAccordion() {
-  const accordionList = document.querySelectorAll(".js-accordion dt");
+  const accordionList = document.querySelectorAll('[data-fac="accordion"] dt');
   const activeClass = "ativo";
   if (accordionList.length) {
     accordionList[0].classList.add(activeClass);
@@ -43,7 +44,9 @@ function initAccordion() {
 initAccordion();
 
 //Scroll Suave Link Interno
-const scrollMenuInterno = document.querySelectorAll('.js-menu a[href^="#"]');
+const scrollMenuInterno = document.querySelectorAll(
+  '[data-menu="link"] a[href^="#"]'
+);
 
 function initScroll() {
   function scrollSection(event) {
@@ -72,7 +75,7 @@ initScroll();
 
 //Animação ao Scroll
 function initAnimacaoScroll() {
-  const sections = document.querySelectorAll(".js-scroll");
+  const sections = document.querySelectorAll('[data-anime="scroll"]');
 
   if (sections.length) {
     function animaScroll() {

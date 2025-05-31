@@ -544,6 +544,7 @@ const valoresComp = compras
   }, 0);
 console.log("soma dos preços é de:", valoresComp);
 
+//FUNCTION
 
 // Retorne a soma total de caracteres dos
 // parágrafos acima utilizando reduce
@@ -578,7 +579,9 @@ console.log(criarElemento("h1", "titulo", "algo"));
 
 const Titulo = criarElemento.bind(null, "h1", "titulo");
 console.log(Titulo("alguma"));
-*/
+
+
+// OBJECT
 
 // Crie uma função que verifique
 // corretamente o tipo de dado
@@ -621,3 +624,26 @@ Object.freeze(configuracao);
 
 console.log(Object.getOwnPropertyNames(String.prototype));
 console.log(Object.getOwnPropertyNames(Array.prototype));
+*/
+
+// DATASET
+
+// Adicione um atributo data-anime="show-down" e
+// data-anime="show-right" a todos as section's
+// com descricão dos animais.
+
+// Utilizando estes atributos, adicione a classe
+// show-down ou show-right a sua respectiva section
+// assim que a mesma aparecer na tela (animacao tab)
+
+//let atributo = document.querySelectorAll(".animais-descricao section");
+//atributo.forEach((section) => {
+//section = section.classList.add(section.dataset.anime);
+//console.log(section);
+//});
+
+// No CSS faça com que show-down anime de cima para baixo
+// e show-right continue com a mesma animação da esquerda
+// para a direita
+
+// Substitua todas as classes js- por data atributes.
