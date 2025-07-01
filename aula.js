@@ -624,7 +624,7 @@ Object.freeze(configuracao);
 
 console.log(Object.getOwnPropertyNames(String.prototype));
 console.log(Object.getOwnPropertyNames(Array.prototype));
-*/
+
 
 // DATASET
 
@@ -686,3 +686,5 @@ let i = 1;
 function contar() {
   tempo.innerText = i++;
 }
+
+*/
