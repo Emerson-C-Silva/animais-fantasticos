@@ -647,3 +647,42 @@ console.log(Object.getOwnPropertyNames(Array.prototype));
 // para a direita
 
 // Substitua todas as classes js- por data atributes.
+
+//--- setTimeout e setInterval ---
+
+// Mude a cor da tela para azul e depois para vermelho a cada 2s.
+//const mudarCor = setInterval(mudarClasse, 2000);
+
+//let i = 0;
+//function mudarClasse() {
+//document.body.classList.add("blue");
+//document.body.classList.toggle("active");
+//}
+
+// Crie um cronometro utilizando o setInterval. Deve ser possível
+// iniciar, pausar e resetar (duplo clique no pausar).
+const iniciar = document.querySelector(".start");
+const pausar = document.querySelector(".pause");
+const tempo = document.querySelector(".tempo");
+let cronometro;
+
+iniciar.addEventListener("click", comecarContagem);
+function comecarContagem() {
+  cronometro = setInterval(contar, 1000);
+  iniciar.setAttribute("disabled", "");
+}
+pausar.addEventListener("click", pausarContagem);
+function pausarContagem() {
+  clearInterval(cronometro);
+  iniciar.removeAttribute("disabled");
+}
+pausar.addEventListener("dblclick", resetarContagem);
+function resetarContagem() {
+  tempo.innerText = 0;
+  i = 0;
+}
+
+let i = 1;
+function contar() {
+  tempo.innerText = i++;
+}
