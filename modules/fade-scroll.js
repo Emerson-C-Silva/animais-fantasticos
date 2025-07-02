@@ -6,7 +6,9 @@ export default function initAnimacaoScroll() {
       sections.forEach((section) => {
         if (section.getBoundingClientRect().top - window.innerHeight * 0.6 < 0)
           section.classList.add("ativo");
-        else section.classList.remove("ativo");
+        else if (section.classList.contains("ativo")) {
+          section.classList.remove("ativo");
+        }
       });
     }
 

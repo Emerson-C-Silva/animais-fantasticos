@@ -20,3 +20,4 @@ export default function initMenuMobile() {
     menuButton.addEventListener("click", openMenu);
   }
 }
+//Menu mobile
