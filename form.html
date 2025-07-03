@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+</head>
+
+<body>
+
+  <style>
+    label {
+      display: block;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: bold;
+      margin-bottom: .5rem;
+      margin-top: 1rem;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    input[type='text'],
+    textarea {
+      width: 100%;
+      padding: .5rem;
+      box-sizing: border-box;
+      border: 2px solid #000;
+      font-size: 1rem;
+      margin-bottom: .5rem;
+    }
+
+    textarea {
+      height: 150px;
+    }
+
+    .invalido {
+      border-color: red;
+    }
+  </style>
+
+  <form name="contato" id="contato">
+    <label for="nome">Nome</label>
+    <input type="text" name="nome" id="nome" required>
+    <span class="erro"></span>
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" required style="width: 100%; padding: .5rem; box-sizing: border-box; border: 2px solid #000; font-size: 1rem; margin-bottom: .5rem;">
+    <span class="erro"></span>
+    <label for="mensagem">Mensagem</label>
+    <textarea name="mensagem" id="mensagem"></textarea>
+    <select name="cores" id="cores">
+      <option value="blue">Azul</option>
+      <option value="red">vermelho</option>
+      <option value="white">Branco</option>
+    </select>
+    <br><br>
+    <input type="color">
+    <br><br>
+    <input type="date">
+    <br><br>
+    <input type="number">
+    <br><br>
+    <input type="range">
+    <br><br>
+    <input type="password">
+    <br><br>
+    <input type="checkbox" value="identidade" id="identidade">
+    <label style="display: inline-block;" for="identidade">Possui identidade</label>
+    <br>
+    <input type="radio" value="rg" id="rg" name="documento">
+    <label style="display: inline-block;" for="rg">RG</label>
+    <input type="radio" value="cnh" id="cnh" name="documento">
+    <label style="display: inline-block;" for="cnh">CNH</label>
+    <input type="radio" value="passaporte" id="passaporte" name="documento">
+    <label style="display: inline-block;" for="passaporte">Passaporte</label>
+  </form>
+  <span class="texto"></span>
+
+  <script>
+    const contato = document.querySelector('#contato');
+    const texto = document.querySelector('.texto');
+    /*
+    console.log(contato.elements.nome);
+    console.log(document.forms[0]);
+    function handleKeyUp(event) {
+      const target = event.target;
+
+      if (!target.checkValidity()) {
+        target.classList.add('invalido');
+        //target.setCustomValidity('Este campo é super importante');
+        contato.nome.setCustomValidity('Nome é totalmente necessário');
+        target.nextElementSibling.innerText = target.validationMessage;
+      };
+      console.log(target.checkValidity());
+      console.log(target.value);
+      texto.innerText = target.value;
+    };
+    //contato.addEventListener('keyup', handleKeyUp);
+    contato.addEventListener('change', handleKeyUp);
+    */
+    function handleKeyUp(event) {
+      const target = event.target;
+      if (target.checked) {
+        console.log(target.value);
+      };
+      document.body.style.backgroundColor = target.value;
+      console.log(target.checked);
+    }
+    contato.addEventListener('change', handleChange);
+
+    //pegar todos os valores de vez
+
+    const dados = {}
+    function handleChange(event) {
+      const target = event.target;
+      dados[target.name] = target.value
+      console.log(dados);
+
+    }
+  </script>
+
+</body>
+
+</html>
