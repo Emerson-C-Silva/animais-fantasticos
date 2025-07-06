@@ -1,0 +1,57 @@
+body {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+label {
+  display: block;
+}
+
+button {
+  display: block;
+  margin-top: 8px;
+  cursor: pointer;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+#searchCep {
+  width: 200px;
+  background: #ccc;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: 2px 2px 2px 0 rgb(0, 0, 0, 0.1);
+  border-radius: 4px;
+  display: block;
+}
+
+.resultadoCep {
+  display: block;
+}
+
+.bitcoin h2 {
+  color: rgb(116, 116, 116);
+}
+.bitcoin {
+  margin-top: 8px;
+  width: 200px;
+  background: #000000;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: 2px 2px 2px 0 rgba(29, 29, 29, 0.1);
+  border-radius: 4px;
+  display: block;
+}
+
+.piada {
+  margin-top: 8px;
+  width: 400px;
+  background: #ccc;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: 2px 2px 2px 0 rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  display: block;
+}
+
+.btc {
+  color: white;
+}
