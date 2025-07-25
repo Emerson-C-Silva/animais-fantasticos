@@ -3,8 +3,8 @@ export default function initFuncionamento() {
   const diasSemana = funcionamento.dataset.semana.split(",").map(Number);
   const horarioSemana = funcionamento.dataset.horario.split(",").map(Number);
 
-  console.log(diasSemana);
-  console.log(horarioSemana);
+  //console.log(diasSemana);
+  //console.log(horarioSemana);
 
   const dataAgora = new Date();
   const diaAgora = dataAgora.getDay();
@@ -15,7 +15,7 @@ export default function initFuncionamento() {
 
   const horarioAberto =
     horarioAgora >= horarioSemana[0] && horarioAgora < horarioSemana[1];
-  console.log(horarioAberto);
+  //console.log(horarioAberto);
 
   if (semanaAberto && horarioAberto) {
     funcionamento.classList.add("open");
