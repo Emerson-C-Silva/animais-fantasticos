@@ -687,7 +687,7 @@ function contar() {
   tempo.innerText = i++;
 }
 
-*/
+
 
 // Extraia o backgroundColor, color e margin do btn
 const btn = document.querySelector("button");
@@ -729,3 +729,4 @@ const cachorro = {
 
 const { cor: bobCor } = cachorro;
 console.log(bobCor);
+*/
