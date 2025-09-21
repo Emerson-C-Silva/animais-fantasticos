@@ -729,4 +729,42 @@ const cachorro = {
 
 const { cor: bobCor } = cachorro;
 console.log(bobCor);
+
+// Reescreva a função utilizando
+// valores iniciais de parâmetros com ES6
+function createButton(background = "blue", color = "red") {
+  const buttonElement = document.createElement("button");
+  buttonElement.style.background = background;
+  buttonElement.style.color = color;
+  return buttonElement;
+}
+
+const redButton = createButton();
+
+// Utilize o método push para inserir as frutas ao final de comidas.
+const frutas = ["Banana", "Uva", "Morango"];
+const comidas = ["Pizza", "Batata"];
+
+comidas.push(...frutas);
+
+console.log(comidas);
 */
+
+// Crie 4 li's na página
+// Utilizando o for...of
+// adicione uma classe a cada li
+
+const lis = document.querySelectorAll(".item");
+console.log(lis);
+
+for (const item of lis) {
+  item.classList.add("ativo");
+}
+
+// Utilize o for...in para listar
+// todos as propriedades e valores
+// do objeto window
+
+for (const prop in window) {
+  console.log(`${prop}: ${window[prop]}`);
+}
