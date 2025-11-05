@@ -21,3 +21,13 @@ initMenuMobile();
 initFuncionamento();
 initFetchAnimais();
 initFetchBitcoin();
+
+//Explicação sobre script externo
+/*
+import $ from "jquery";
+import _ from "lodash";
+
+$("nav").hide();
+const diferenca = _.difference(["banana", "uva"], ["banana", "morango"]);
+console.log(diferenca);
+*/

@@ -35,7 +35,7 @@ arrayGrid.forEach(function (item) {
 const allImg = document.querySelectorAll("img");
 console.log(allImg);
 
-// Retorne no console apenas as imagens que começaram com a palavra imagem
+//Retorne no console apenas as imagens que começaram com a palavra imagem
 const ImgStart = document.querySelectorAll('img[src^="img/imagem"]');
 console.log(ImgStart);
 
@@ -51,8 +51,7 @@ console.log(firstH2);
 
 // Selecione o último p do site
 const lastP = document.querySelectorAll("p");
-console.log(lastP[lastP.length - 1]); 
-
+console.log(lastP[lastP.length-1]); 
 // Mostre no console cada parágrado do site
 const paragrafo = document.querySelectorAll("p");
 console.log(paragrafo);
@@ -132,7 +131,6 @@ if (small.matches) {
   const menu = document.querySelector(".menu");
   menu.classList.add("menu-mobile");
 }
-  
 
 // Quando o usuário clicar nos links internos do site,
 // adicione a classe ativo ao item clicado e remova dos
@@ -686,8 +684,6 @@ let i = 1;
 function contar() {
   tempo.innerText = i++;
 }
-
-
 
 // Extraia o backgroundColor, color e margin do btn
 const btn = document.querySelector("button");

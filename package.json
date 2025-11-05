@@ -1,0 +1,22 @@
+{
+  "name": "animais-fantasticos---eslint",
+  "version": "1.0.0",
+  "main": "aula.js",
+  "scripts": {
+    "build": "webpack --mode production ./script.js -o ./main.js",
+    "dev": "webpack --mode development --watch ./script.js -o ./main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "eslint": "^9.39.0",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "jquery": "^3.7.1",
+    "lodash": "^4.17.21"
+  }
+}
